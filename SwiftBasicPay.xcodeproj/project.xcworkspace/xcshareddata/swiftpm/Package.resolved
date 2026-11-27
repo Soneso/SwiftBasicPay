@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Soneso/stellar-ios-mac-sdk",
       "state" : {
-        "revision" : "5efbe33815b7111d0b7c4c626b550ba4269a40d6",
-        "version" : "3.15.0"
+        "revision" : "adff2867e9c04d57cdec022849f00e72c5cb82e9",
+        "version" : "3.17.0"
       }
     },
     {
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Soneso/stellar-swift-wallet-sdk",
       "state" : {
-        "revision" : "d52eb0ae20b917a3c1caa9a13771ffb0aa1a0495",
-        "version" : "0.9.9"
+        "revision" : "43eb4849cd9fe6c7c3b6ed44023696386aaa7f16",
+        "version" : "0.9.10"
       }
     }
   ],
